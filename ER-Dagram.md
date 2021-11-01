@@ -1,1 +1,0 @@
-[ER Diagram](https://app.diagrams.net/#HAlexanderG-v%2Fgit--course%2Fmaster%2FUntitled%20Diagram.drawio)
