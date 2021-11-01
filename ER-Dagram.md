@@ -1,1 +1,1 @@
-![EF diagram](https://yadi.sk/i/-kzTvK_4A78rIg)
+https://yadi.sk/i/-kzTvK_4A78rIg
